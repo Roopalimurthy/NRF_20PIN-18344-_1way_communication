@@ -1,0 +1,77 @@
+Version 4.0 HI-TECH Software Intermediate Code
+[v F50 `*uc ~T0 @X0 1 t ]
+"34 ./Packet_Frame.h
+[; ;./Packet_Frame.h: 34: uint8_t DataRxBuffer[20];
+[v _DataRxBuffer `uc ~T0 @X0 -> 20 `i e ]
+"35
+[; ;./Packet_Frame.h: 35: uint8_t PayLoadData[13];
+[v _PayLoadData `uc ~T0 @X0 -> 13 `i e ]
+"27 Packet_Frame.c
+[; ;Packet_Frame.c: 27: void createDataTxFormat(uint8_t *const pv_CreateFrame ,uint8_t *pv_PayLoad, int PayloadLen)
+[v _createDataTxFormat `(v ~T0 @X0 1 ef3`C*uc`*uc`i ]
+"28
+[; ;Packet_Frame.c: 28: {
+{
+[e :U _createDataTxFormat ]
+[v F52 `*uc ~T0 @X0 1 t ]
+"27
+[; ;Packet_Frame.c: 27: void createDataTxFormat(uint8_t *const pv_CreateFrame ,uint8_t *pv_PayLoad, int PayloadLen)
+[v _pv_CreateFrame `C*uc ~T0 @X0 1 r1 ]
+[v _pv_PayLoad `*uc ~T0 @X0 1 r2 ]
+[v _PayloadLen `i ~T0 @X0 1 r3 ]
+"28
+[; ;Packet_Frame.c: 28: {
+[f ]
+"31
+[; ;Packet_Frame.c: 31:     uint8_t Index_u8 = 0;
+[v _Index_u8 `uc ~T0 @X0 1 a ]
+[e = _Index_u8 -> -> 0 `i `uc ]
+"32
+[; ;Packet_Frame.c: 32:     int i = 0;
+[v _i `i ~T0 @X0 1 a ]
+[e = _i -> 0 `i ]
+"34
+[; ;Packet_Frame.c: 34:     pv_CreateFrame[Index_u8++] = 0x01;
+[e = *U + _pv_CreateFrame * -> ++ _Index_u8 -> -> 1 `i `uc `ux -> -> # *U _pv_CreateFrame `ui `ux -> -> 1 `i `uc ]
+"35
+[; ;Packet_Frame.c: 35:     pv_CreateFrame[Index_u8++] = 0x50;
+[e = *U + _pv_CreateFrame * -> ++ _Index_u8 -> -> 1 `i `uc `ux -> -> # *U _pv_CreateFrame `ui `ux -> -> 80 `i `uc ]
+"36
+[; ;Packet_Frame.c: 36:     pv_CreateFrame[Index_u8++] = 0x56;
+[e = *U + _pv_CreateFrame * -> ++ _Index_u8 -> -> 1 `i `uc `ux -> -> # *U _pv_CreateFrame `ui `ux -> -> 86 `i `uc ]
+"37
+[; ;Packet_Frame.c: 37:     pv_CreateFrame[Index_u8++] = 0x02;
+[e = *U + _pv_CreateFrame * -> ++ _Index_u8 -> -> 1 `i `uc `ux -> -> # *U _pv_CreateFrame `ui `ux -> -> 2 `i `uc ]
+"38
+[; ;Packet_Frame.c: 38:     pv_CreateFrame[Index_u8++] = 0x03;
+[e = *U + _pv_CreateFrame * -> ++ _Index_u8 -> -> 1 `i `uc `ux -> -> # *U _pv_CreateFrame `ui `ux -> -> 3 `i `uc ]
+"39
+[; ;Packet_Frame.c: 39:     pv_CreateFrame[Index_u8++] = PayloadLen;
+[e = *U + _pv_CreateFrame * -> ++ _Index_u8 -> -> 1 `i `uc `ux -> -> # *U _pv_CreateFrame `ui `ux -> _PayloadLen `uc ]
+"40
+[; ;Packet_Frame.c: 40:     for(i=0;i<PayloadLen;i++)
+{
+[e = _i -> 0 `i ]
+[e $U 5  ]
+[e :U 2 ]
+"41
+[; ;Packet_Frame.c: 41:     {
+{
+"42
+[; ;Packet_Frame.c: 42:        pv_CreateFrame[Index_u8++] = pv_PayLoad[i];
+[e = *U + _pv_CreateFrame * -> ++ _Index_u8 -> -> 1 `i `uc `ux -> -> # *U _pv_CreateFrame `ui `ux *U + _pv_PayLoad * -> _i `x -> -> # *U _pv_PayLoad `i `x ]
+"43
+[; ;Packet_Frame.c: 43:     }
+}
+[e ++ _i -> 1 `i ]
+[e :U 5 ]
+[e $ < _i _PayloadLen 2  ]
+[e :U 3 ]
+}
+"44
+[; ;Packet_Frame.c: 44:     pv_CreateFrame[Index_u8] = 0x04;
+[e = *U + _pv_CreateFrame * -> _Index_u8 `ux -> -> # *U _pv_CreateFrame `ui `ux -> -> 4 `i `uc ]
+"46
+[; ;Packet_Frame.c: 46: }
+[e :UE 1 ]
+}

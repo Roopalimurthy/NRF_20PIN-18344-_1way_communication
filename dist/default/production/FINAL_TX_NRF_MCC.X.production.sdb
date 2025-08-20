@@ -1,0 +1,429 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PIC14E ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16LF18344 ]
+[d frameptr 6 ]
+"84 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/spi1.c
+[e E355 . `uc
+SPI1_DEFAULT 0
+]
+"4 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\memset.c
+[v _memset memset `(*.4v  1 e 1 0 ]
+"10 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"3 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\strcpy.c
+[v _strcpy strcpy `(*.4uc  1 e 1 0 ]
+"4 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"19 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\ISR_Handlers1.c
+[v _My_NRF_IRQ_Logic My_NRF_IRQ_Logic `(v  1 e 1 0 ]
+"29
+[v _get_NRF_IRQ_IOCStatus get_NRF_IRQ_IOCStatus `(a  1 e 1 0 ]
+"58 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\main1.c
+[v _main main `(v  1 e 1 0 ]
+"52 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
+"50 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+"60
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+"74
+[v _WDT_Initialize WDT_Initialize `(v  1 e 1 0 ]
+"80
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+"57 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+"144
+[v _IOCCF5_ISR IOCCF5_ISR `(v  1 e 1 0 ]
+"159
+[v _IOCCF5_SetInterruptHandler IOCCF5_SetInterruptHandler `(v  1 e 1 0 ]
+"166
+[v _IOCCF5_DefaultInterruptHandler IOCCF5_DefaultInterruptHandler `(v  1 e 1 0 ]
+"67 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/spi1.c
+[v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
+"104
+[v _SPI1_ExchangeByte SPI1_ExchangeByte `(uc  1 e 1 0 ]
+"149
+[v _SPI1_Isr SPI1_Isr `(v  1 e 1 0 ]
+"159
+[v _SPI1_SetInterruptHandler SPI1_SetInterruptHandler `(v  1 e 1 0 ]
+"32 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\NRF.c
+[v _Nrf_Command_Write Nrf_Command_Write `(v  1 e 1 0 ]
+"82
+[v _Nrf_TX_RX_Init Nrf_TX_RX_Init `(v  1 e 1 0 ]
+"178
+[v _Nrf_Data_Write Nrf_Data_Write `(v  1 e 1 0 ]
+"205
+[v _nrf_Add_Data_write nrf_Add_Data_write `(uc  1 e 1 0 ]
+"311
+[v _Spi_Byte_Write Spi_Byte_Write `(v  1 e 1 0 ]
+"24 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X/NRF.h
+[v _V_NRF_IRQ_IOCFlag_br@NRF$F168 V_NRF_IRQ_IOCFlag_br `a  1 s 1 V_NRF_IRQ_IOCFlag_br ]
+"166
+[v _Address Address `[6]uc  1 e 6 0 ]
+"168
+[v _Flag_Nrf_TxRx_ISR Flag_Nrf_TxRx_ISR `uc  1 e 1 0 ]
+[s S597 . 1 `uc 1 INTEDG 1 0 :1:0 
+`uc 1 . 1 0 :5:1 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+"362 C:/Users/dell/.mchp_packs/Microchip/PIC16F1xxxx_DFP/1.27.418/xc8\pic\include\proc\pic16lf18344.h
+[u S602 . 1 `S597 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES602  1 e 1 @11 ]
+[s S379 . 1 `uc 1 TMR1IF 1 0 :1:0 
+`uc 1 TMR2IF 1 0 :1:1 
+`uc 1 BCL1IF 1 0 :1:2 
+`uc 1 SSP1IF 1 0 :1:3 
+`uc 1 TXIF 1 0 :1:4 
+`uc 1 RCIF 1 0 :1:5 
+`uc 1 ADIF 1 0 :1:6 
+`uc 1 TMR1GIF 1 0 :1:7 
+]
+"583
+[u S388 . 1 `S379 1 . 1 0 ]
+[v _PIR1bits PIR1bits `VES388  1 e 1 @17 ]
+"1637
+[v _TRISA TRISA `VEuc  1 e 1 @140 ]
+"1682
+[v _TRISB TRISB `VEuc  1 e 1 @141 ]
+[s S334 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"1696
+[u S340 . 1 `S334 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES340  1 e 1 @141 ]
+"1721
+[v _TRISC TRISC `VEuc  1 e 1 @142 ]
+[s S303 . 1 `uc 1 TMR1IE 1 0 :1:0 
+`uc 1 TMR2IE 1 0 :1:1 
+`uc 1 BCL1IE 1 0 :1:2 
+`uc 1 SSP1IE 1 0 :1:3 
+`uc 1 TXIE 1 0 :1:4 
+`uc 1 RCIE 1 0 :1:5 
+`uc 1 ADIE 1 0 :1:6 
+`uc 1 TMR1GIE 1 0 :1:7 
+]
+"1833
+[u S312 . 1 `S303 1 . 1 0 ]
+[v _PIE1bits PIE1bits `VES312  1 e 1 @145 ]
+"2053
+[v _WDTCON WDTCON `VEuc  1 e 1 @151 ]
+"2369
+[v _LATA LATA `VEuc  1 e 1 @268 ]
+"2414
+[v _LATB LATB `VEuc  1 e 1 @269 ]
+[s S53 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"2428
+[u S59 . 1 `S53 1 . 1 0 ]
+[v _LATBbits LATBbits `VES59  1 e 1 @269 ]
+"2453
+[v _LATC LATC `VEuc  1 e 1 @270 ]
+[s S23 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 LATC3 1 0 :1:3 
+`uc 1 LATC4 1 0 :1:4 
+`uc 1 LATC5 1 0 :1:5 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"2470
+[u S32 . 1 `S23 1 . 1 0 ]
+[v _LATCbits LATCbits `VES32  1 e 1 @270 ]
+"3008
+[v _ANSELA ANSELA `VEuc  1 e 1 @396 ]
+"3053
+[v _ANSELB ANSELB `VEuc  1 e 1 @397 ]
+"3092
+[v _ANSELC ANSELC `VEuc  1 e 1 @398 ]
+"3988
+[v _WPUA WPUA `VEuc  1 e 1 @524 ]
+"4038
+[v _WPUB WPUB `VEuc  1 e 1 @525 ]
+"4077
+[v _WPUC WPUC `VEuc  1 e 1 @526 ]
+"4139
+[v _SSP1BUF SSP1BUF `VEuc  1 e 1 @529 ]
+"4393
+[v _SSP1ADD SSP1ADD `VEuc  1 e 1 @530 ]
+"4901
+[v _SSP1STAT SSP1STAT `VEuc  1 e 1 @532 ]
+"5023
+[v _SSP1CON1 SSP1CON1 `VEuc  1 e 1 @533 ]
+[s S349 . 1 `uc 1 SSPM 1 0 :4:0 
+`uc 1 CKP 1 0 :1:4 
+`uc 1 SSPEN 1 0 :1:5 
+`uc 1 SSPOV 1 0 :1:6 
+`uc 1 WCOL 1 0 :1:7 
+]
+"5056
+[s S355 . 1 `uc 1 SSPM0 1 0 :1:0 
+`uc 1 SSPM1 1 0 :1:1 
+`uc 1 SSPM2 1 0 :1:2 
+`uc 1 SSPM3 1 0 :1:3 
+]
+[u S360 . 1 `S349 1 . 1 0 `S355 1 . 1 0 ]
+[v _SSP1CON1bits SSP1CON1bits `VES360  1 e 1 @533 ]
+"5293
+[v _SSP1CON2 SSP1CON2 `VEuc  1 e 1 @534 ]
+"5537
+[v _ODCONA ODCONA `VEuc  1 e 1 @652 ]
+"5582
+[v _ODCONB ODCONB `VEuc  1 e 1 @653 ]
+"5621
+[v _ODCONC ODCONC `VEuc  1 e 1 @654 ]
+"6087
+[v _SLRCONA SLRCONA `VEuc  1 e 1 @780 ]
+"6132
+[v _SLRCONB SLRCONB `VEuc  1 e 1 @781 ]
+"6171
+[v _SLRCONC SLRCONC `VEuc  1 e 1 @782 ]
+"6549
+[v _INLVLA INLVLA `VEuc  1 e 1 @908 ]
+"6599
+[v _INLVLB INLVLB `VEuc  1 e 1 @909 ]
+"6638
+[v _INLVLC INLVLC `VEuc  1 e 1 @910 ]
+[s S526 . 1 `uc 1 IOCCP0 1 0 :1:0 
+`uc 1 IOCCP1 1 0 :1:1 
+`uc 1 IOCCP2 1 0 :1:2 
+`uc 1 IOCCP3 1 0 :1:3 
+`uc 1 IOCCP4 1 0 :1:4 
+`uc 1 IOCCP5 1 0 :1:5 
+`uc 1 IOCCP6 1 0 :1:6 
+`uc 1 IOCCP7 1 0 :1:7 
+]
+"6984
+[u S535 . 1 `S526 1 . 1 0 ]
+[v _IOCCPbits IOCCPbits `VES535  1 e 1 @919 ]
+[s S505 . 1 `uc 1 IOCCN0 1 0 :1:0 
+`uc 1 IOCCN1 1 0 :1:1 
+`uc 1 IOCCN2 1 0 :1:2 
+`uc 1 IOCCN3 1 0 :1:3 
+`uc 1 IOCCN4 1 0 :1:4 
+`uc 1 IOCCN5 1 0 :1:5 
+`uc 1 IOCCN6 1 0 :1:6 
+`uc 1 IOCCN7 1 0 :1:7 
+]
+"7046
+[u S514 . 1 `S505 1 . 1 0 ]
+[v _IOCCNbits IOCCNbits `VES514  1 e 1 @920 ]
+[s S484 . 1 `uc 1 IOCCF0 1 0 :1:0 
+`uc 1 IOCCF1 1 0 :1:1 
+`uc 1 IOCCF2 1 0 :1:2 
+`uc 1 IOCCF3 1 0 :1:3 
+`uc 1 IOCCF4 1 0 :1:4 
+`uc 1 IOCCF5 1 0 :1:5 
+`uc 1 IOCCF6 1 0 :1:6 
+`uc 1 IOCCF7 1 0 :1:7 
+]
+"7108
+[u S493 . 1 `S484 1 . 1 0 ]
+[v _IOCCFbits IOCCFbits `VES493  1 e 1 @921 ]
+"11472
+[v _PMD0 PMD0 `VEuc  1 e 1 @2321 ]
+"11517
+[v _PMD1 PMD1 `VEuc  1 e 1 @2322 ]
+"11579
+[v _PMD2 PMD2 `VEuc  1 e 1 @2323 ]
+"11619
+[v _PMD3 PMD3 `VEuc  1 e 1 @2324 ]
+"11681
+[v _PMD4 PMD4 `VEuc  1 e 1 @2325 ]
+"11709
+[v _PMD5 PMD5 `VEuc  1 e 1 @2326 ]
+"11818
+[v _OSCCON1 OSCCON1 `VEuc  1 e 1 @2329 ]
+"11958
+[v _OSCCON3 OSCCON3 `VEuc  1 e 1 @2331 ]
+"12055
+[v _OSCEN OSCEN `VEuc  1 e 1 @2333 ]
+"12101
+[v _OSCTUNE OSCTUNE `VEuc  1 e 1 @2334 ]
+"12159
+[v _OSCFRQ OSCFRQ `VEuc  1 e 1 @2335 ]
+"12901
+[v _SSP1CLKPPS SSP1CLKPPS `VEuc  1 e 1 @3616 ]
+"12953
+[v _SSP1DATPPS SSP1DATPPS `VEuc  1 e 1 @3617 ]
+"13709
+[v _RB4PPS RB4PPS `VEuc  1 e 1 @3740 ]
+"13729
+[v _RB5PPS RB5PPS `VEuc  1 e 1 @3741 ]
+"55 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\main1.c
+[v _data data `[12]uc  1 e 12 0 ]
+"56
+[v _i i `i  1 s 2 i ]
+"54 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/pin_manager.c
+[v _IOCCF5_InterruptHandler IOCCF5_InterruptHandler `*.37(v  1 e 2 0 ]
+[s S291 . 4 `uc 1 con1 1 0 `uc 1 stat 1 1 `uc 1 add 1 2 `uc 1 operation 1 3 ]
+"63 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/spi1.c
+[v _spi1_configuration spi1_configuration `DC[1]S291  1 s 4 spi1_configuration ]
+"64 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/spi1.h
+[v _MSSP1_InterruptHandler MSSP1_InterruptHandler `*.37(v  1 e 2 0 ]
+"58 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\main1.c
+[v _main main `(v  1 e 1 0 ]
+{
+"79
+} 0
+"3 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\strcpy.c
+[v _strcpy strcpy `(*.4uc  1 e 1 0 ]
+{
+[v strcpy@dest dest `*.4uc  1 a 1 wreg ]
+"5
+[v strcpy@s s `*.25DCuc  1 a 2 4 ]
+"6
+[v strcpy@d d `*.4uc  1 a 1 6 ]
+"3
+[v strcpy@dest dest `*.4uc  1 a 1 wreg ]
+[v strcpy@src src `*.25DCuc  1 p 2 0 ]
+"5
+[v strcpy@dest dest `*.4uc  1 a 1 7 ]
+"9
+} 0
+"4 C:\Program Files\Microchip\xc8\v2.36\pic\sources\c99\common\memset.c
+[v _memset memset `(*.4v  1 e 1 0 ]
+{
+[v memset@dest dest `*.4v  1 a 1 wreg ]
+"7
+[v memset@k k `ui  1 a 2 6 ]
+"6
+[v memset@s s `*.4uc  1 a 1 9 ]
+"4
+[v memset@dest dest `*.4v  1 a 1 wreg ]
+[v memset@c c `i  1 p 2 0 ]
+[v memset@n n `ui  1 p 2 2 ]
+"6
+[v memset@dest dest `*.4v  1 a 1 8 ]
+"90
+} 0
+"50 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/mcc.c
+[v _SYSTEM_Initialize SYSTEM_Initialize `(v  1 e 1 0 ]
+{
+"58
+} 0
+"74
+[v _WDT_Initialize WDT_Initialize `(v  1 e 1 0 ]
+{
+"78
+} 0
+"67 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/spi1.c
+[v _SPI1_Initialize SPI1_Initialize `(v  1 e 1 0 ]
+{
+"82
+} 0
+"159
+[v _SPI1_SetInterruptHandler SPI1_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v SPI1_SetInterruptHandler@handler handler `*.37(v  1 p 2 0 ]
+"162
+} 0
+"80 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/mcc.c
+[v _PMD_Initialize PMD_Initialize `(v  1 e 1 0 ]
+{
+"94
+} 0
+"57 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/pin_manager.c
+[v _PIN_MANAGER_Initialize PIN_MANAGER_Initialize `(v  1 e 1 0 ]
+{
+"130
+} 0
+"159
+[v _IOCCF5_SetInterruptHandler IOCCF5_SetInterruptHandler `(v  1 e 1 0 ]
+{
+[v IOCCF5_SetInterruptHandler@InterruptHandler InterruptHandler `*.37(v  1 p 2 0 ]
+"161
+} 0
+"60 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/mcc.c
+[v _OSCILLATOR_Initialize OSCILLATOR_Initialize `(v  1 e 1 0 ]
+{
+"72
+} 0
+"178 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\NRF.c
+[v _Nrf_Data_Write Nrf_Data_Write `(v  1 e 1 0 ]
+{
+[v Nrf_Data_Write@v_DataAddress_u8r v_DataAddress_u8r `DC*.4uc  1 a 1 wreg ]
+[v Nrf_Data_Write@v_DataAddress_u8r v_DataAddress_u8r `DC*.4uc  1 a 1 wreg ]
+"181
+[v Nrf_Data_Write@v_DataAddress_u8r v_DataAddress_u8r `DC*.4uc  1 a 1 12 ]
+"190
+} 0
+"29 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\ISR_Handlers1.c
+[v _get_NRF_IRQ_IOCStatus get_NRF_IRQ_IOCStatus `(a  1 e 1 0 ]
+{
+"34
+} 0
+"82 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\NRF.c
+[v _Nrf_TX_RX_Init Nrf_TX_RX_Init `(v  1 e 1 0 ]
+{
+[v Nrf_TX_RX_Init@v_NrfOpMode_u8r v_NrfOpMode_u8r `uc  1 a 1 wreg ]
+[v Nrf_TX_RX_Init@v_NrfOpMode_u8r v_NrfOpMode_u8r `uc  1 a 1 wreg ]
+"86
+[v Nrf_TX_RX_Init@v_NrfOpMode_u8r v_NrfOpMode_u8r `uc  1 a 1 9 ]
+"162
+} 0
+"205
+[v _nrf_Add_Data_write nrf_Add_Data_write `(uc  1 e 1 0 ]
+{
+[v nrf_Add_Data_write@v_CommandReg_u8r v_CommandReg_u8r `uc  1 a 1 wreg ]
+"207
+[v nrf_Add_Data_write@v_loopCount_u8r v_loopCount_u8r `uc  1 a 1 6 ]
+"205
+[v nrf_Add_Data_write@v_CommandReg_u8r v_CommandReg_u8r `uc  1 a 1 wreg ]
+[v nrf_Add_Data_write@v_DataAddress_u8r v_DataAddress_u8r `DC*.4uc  1 p 1 2 ]
+[v nrf_Add_Data_write@v_DataSize_u8r v_DataSize_u8r `uc  1 p 1 3 ]
+"209
+[v nrf_Add_Data_write@v_CommandReg_u8r v_CommandReg_u8r `uc  1 a 1 5 ]
+"235
+} 0
+"32
+[v _Nrf_Command_Write Nrf_Command_Write `(v  1 e 1 0 ]
+{
+[v Nrf_Command_Write@v_Address_u8r v_Address_u8r `uc  1 a 1 wreg ]
+[v Nrf_Command_Write@v_Address_u8r v_Address_u8r `uc  1 a 1 wreg ]
+[v Nrf_Command_Write@v_Data_u8r v_Data_u8r `uc  1 p 1 2 ]
+"35
+[v Nrf_Command_Write@v_Address_u8r v_Address_u8r `uc  1 a 1 3 ]
+"42
+} 0
+"311
+[v _Spi_Byte_Write Spi_Byte_Write `(v  1 e 1 0 ]
+{
+[v Spi_Byte_Write@v_SpiDataWrite_u8r v_SpiDataWrite_u8r `uc  1 a 1 wreg ]
+[v Spi_Byte_Write@v_SpiDataWrite_u8r v_SpiDataWrite_u8r `uc  1 a 1 wreg ]
+"313
+[v Spi_Byte_Write@v_SpiDataWrite_u8r v_SpiDataWrite_u8r `uc  1 a 1 1 ]
+"314
+} 0
+"104 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/spi1.c
+[v _SPI1_ExchangeByte SPI1_ExchangeByte `(uc  1 e 1 0 ]
+{
+[v SPI1_ExchangeByte@data data `uc  1 a 1 wreg ]
+[v SPI1_ExchangeByte@data data `uc  1 a 1 wreg ]
+"106
+[v SPI1_ExchangeByte@data data `uc  1 a 1 0 ]
+"110
+} 0
+"52 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/interrupt_manager.c
+[v _INTERRUPT_InterruptManager INTERRUPT_InterruptManager `II(v  1 e 1 0 ]
+{
+"74
+} 0
+"149 C:\Users\dell\newMPLABproLDR_\FINAL_TX_NRF_MCC.X\mcc_generated_files/spi1.c
+[v _SPI1_Isr SPI1_Isr `(v  1 e 1 0 ]
+{
+"157
+} 0
